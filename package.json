@@ -5,7 +5,10 @@
   "description": "Express middleware for parsing the Accept-Language header.",
   "author": "Chris Probably",
   "license": "MIT",
-  "repository": "https://github.com/chrisprobably/accept-language-middleware",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chrisprobably/accept-language-middleware.git"
+  },
   "keywords": [
     "locale",
     "express",
@@ -29,8 +32,8 @@
   },
   "devDependencies": {
     "mock-express-request": "^0.2.2",
-    "semantic-release": "^24.2.5",
-    "sinon": "^21.0.0",
-    "tap": "^21.1.0"
+    "semantic-release": "^25",
+    "sinon": "^22.1.0",
+    "tap": "^21.8.2"
   }
 }
